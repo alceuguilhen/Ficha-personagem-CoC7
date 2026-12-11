@@ -1,0 +1,36 @@
+==================================================
+ INVESTIGADOR: JERONIMO
+ OCUPAÇÃO: Detetive Policial
+==================================================
+
+--- ATRIBUTOS BASE ---
+FOR: 50  |  CON: 85  |  TAM: 70
+DES: 25  |  APA: 60  |  INT: 90
+POD: 30  |  EDU: 70
+
+--- ATRIBUTOS DERIVADOS ---
+Pontos de Vida (PV): 92
+Pontos de Magia (PM): 6
+Sanidade Inicial: 30
+Corpo (Build): 0
+Bônus de Dano: 0
+
+--- PERÍCIAS ---
+- Armas de Fogo: 80%
+- Avaliação: 65%
+- Biblioteca: 20%
+- Charme: 75%
+- Direito: 20%
+- Encontrar: 45%
+- Escutar: 95%
+- História: 5%
+- Intimidação: 35%
+- Lábia: 5%
+- Medicina: 61%
+- Persuasão: 10%
+- Primeiros Socorros: 30%
+- Psicologia: 60%
+
+==================================================
+ Ficha gerada automaticamente pelo Python!
+==================================================

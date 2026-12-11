@@ -1,0 +1,65 @@
+{
+  "pericias_base": {
+    "Armas de Fogo": 20,
+    "Avaliação": 5,
+    "Biblioteca": 20,
+    "Direito": 5,
+    "Encontrar": 25,
+    "Escutar": 20,
+    "História": 5,
+    "Medicina": 1,
+    "Primeiros Socorros": 30,
+    "Psicologia": 10,
+    "Charme": 15,
+    "Lábia": 5,
+    "Intimidação": 15,
+    "Persuasão": 10
+  },
+  "ocupacoes": [
+    {
+      "nome": "Antiquário",
+      "formula_pontos": "EDU * 4",
+      "credito_min": 30,
+      "credito_max": 70,
+      "pericias": [
+        "Avaliação",
+        "Arte/Ofício",
+        "História",
+        "Biblioteca",
+        "Outras Línguas",
+        "Encontrar",
+        {"tipo": "livre", "quantidade": 2}
+      ]
+    },
+    {
+      "nome": "Médico",
+      "formula_pontos": "EDU * 4",
+      "credito_min": 30,
+      "credito_max": 80,
+      "pericias": [
+        "Primeiros Socorros",
+        "Outras Línguas (Latim)",
+        "Medicina",
+        "Psicologia",
+        "Ciência (Biologia)",
+        "Ciência (Farmácia)",
+        {"tipo": "livre", "quantidade": 2}
+      ]
+    },
+    {
+      "nome": "Detetive Policial",
+      "formula_pontos": "EDU * 2 + max(FOR, DES) * 2",
+      "credito_min": 20,
+      "credito_max": 50,
+      "pericias": [
+        "Armas de Fogo",
+        "Direito",
+        "Escutar",
+        "Psicologia",
+        "Encontrar",
+        {"tipo": "escolha", "opcoes": ["Charme", "Lábia", "Intimidação", "Persuasão"], "quantidade": 1},
+        {"tipo": "livre", "quantidade": 1}
+      ]
+    }
+  ]
+}
